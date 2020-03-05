@@ -1,0 +1,1 @@
+When you stop an amazon EC2 instance, the instance will be shutdown and the virtual machine that was provisioned for you will be permanently taken away and you will no longer be charged for instance usage. When you start a stopped instance the EBS volume is simply attached to the newly provisioned instance
